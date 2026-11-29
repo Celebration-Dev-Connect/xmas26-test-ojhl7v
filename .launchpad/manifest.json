@@ -1,5 +1,7 @@
 {
   "prefix": "xmas26",
   "scoreboardUrl": "",
-  "templateVersion": "1"
+  "templateVersion": "1",
+  "starter": "node",
+  "testCommand": "npm test"
 }
